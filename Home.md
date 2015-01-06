@@ -11,6 +11,8 @@ be achieved with example(gQTLbrowse) after installing the gQTLbrowser package.
 
 ![PNG for demo display](https://github.com/vjcitn/gQTLbrowser/blob/master/gQTLbrowser/inst/figs/newplot.png)
 
+![png for demo](https://github.com/vjcitn/gQTLbrowser/blob/master/inst/figs/newplot.png)
+
 N.B.  Other approaches to interactive eQTL visualization are available from, e.g., Karl Broman.
 
 
